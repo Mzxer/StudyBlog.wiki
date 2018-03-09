@@ -110,7 +110,7 @@
 ### 问题
 
 - 使用账号登录时，会出现文件过大上传不了的情况。使用 ssh 登录优于用账号登录。
-
-	 获取 git 忽略文件 	 $ curl -o .gitignore https://www.gitignore.io/api/swift
+- 获取 git 忽略文件 $ curl -o .gitignore https://www.gitignore.io/api/swift
+- [Git 相关书本](https://git-scm.com/book/zh/v2/%E8%B5%B7%E6%AD%A5-%E5%85%B3%E4%BA%8E%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6)
 
   ​
