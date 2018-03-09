@@ -79,7 +79,7 @@
 
 1. 将br2 衍合到 br1 中  `git rebase branchname1 branchname2`
 2. 衍合冲突后继续  `git rebase --continue `
-	. 停止衍合  `git rebase —abort`	
+3. 停止衍合  `git rebase —abort`	
 
 ### 缓存
 
