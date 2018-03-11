@@ -10,7 +10,7 @@
   ```
   创建: git branch  branchName  
   重命名: git branch -m newbranchName oldbranchName
-  删除: git branch 	-d branchName
+  删除: git branch -d branchName
   查询: git branch  
   切换: git checkout branchName
   创建并且切换: git checkout -b branchName
@@ -34,10 +34,10 @@
 - 本地与远处
 
   ```
-  本地创建远程:			git push -u origin branchname:branchname
-  远程创建本地:			git pull origin branchname:branchname 
-  远程创建本地并且切换:	 git checkout origin/remoteName -b localName
-  本地 rebase 远程:    git pull --rebase
+  本地创建远程: git push -u origin branchname:branchname
+  远程创建本地: git pull origin branchname:branchname 
+  远程创建本地并且切换: git checkout origin/remoteName -b localName
+  本地 rebase 远程: git pull --rebase
   ```
 
 ### 标签
