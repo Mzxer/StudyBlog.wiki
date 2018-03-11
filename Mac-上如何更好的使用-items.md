@@ -31,13 +31,9 @@
 
 - `ctrl-l` ：清屏
 
-- ​
-
 - 注意：上面的 `alt` 相关的操作在 mac 上是用 `esc` 来代替的 ，需要进行设置转换， 打开 items 的偏好设置 `cmd + ,` ，然后进行以下操作。
 
   ![](https://ws2.sinaimg.cn/large/006tNc79ly1fp8sfoqcolj31km0vgaj7.jpg)
-
-  ​
 
 - 附一张网上看到的图（对应的是 ecmas 的，但是结合记忆会好很多）：![快捷键图](https://ws1.sinaimg.cn/large/006tNc79ly1fp8sdrw7jij30nu080wez.jpg)
 
