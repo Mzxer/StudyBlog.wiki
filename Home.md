@@ -1,4 +1,4 @@
 # 工具类
-## Git
 - [Git 的基础知识点](https://github.com/Mzxer/Study/wiki/Git-%E7%9A%84%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E7%82%B9)
 - [Mac 如何更好的使用 items](https://github.com/Mzxer/Study/wiki/Mac-%E4%B8%8A%E5%A6%82%E4%BD%95%E6%9B%B4%E5%A5%BD%E7%9A%84%E4%BD%BF%E7%94%A8-items)
+- [Mac 好用的软件及资源](https://github.com/Mzxer/Study/wiki/Mac-%E4%B8%8A%E5%A6%82%E4%BD%95%E6%9B%B4%E5%A5%BD%E7%9A%84%E4%BD%BF%E7%94%A8-items)
