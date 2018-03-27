@@ -18,6 +18,7 @@
 - UML：startUML
 - 编程：Subline text
 - 设计：Sketch
+- RSS：Feedly
 
 浏览器插件：
 - Google keep（工作任务记录）
