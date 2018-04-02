@@ -89,6 +89,12 @@
 4. 放弃修改 ` git checkout ./`
 5. 放弃未追踪文件  `git add . && git stash && git stash drop`
 
+### 查看修改
+1. 查看未加到追踪的文件变得：`git diff`
+2. 查看加到追踪的文件变得：`git diff --cached`
+2. 查看某个文件的变得：`git diff fileName`
+
+
 ### 恢复被删除的分支
 
 - 查看所有的操作日志： `git reflog show or git log -g` 
