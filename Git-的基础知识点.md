@@ -100,6 +100,15 @@
 - 查看所有的操作日志： `git reflog show or git log -g` 
 - 利用commit_id 从新建立分支:  ` git br br_name commit_id`
 
+### 修改 .gitignore 文件
+
+```
+git rm -r --cached .
+git add .
+git commit -m ".gitignore is now working"
+
+```
+
 ### Git 全局配置
 
 - https
