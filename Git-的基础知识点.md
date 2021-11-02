@@ -109,6 +109,12 @@ git commit -m ".gitignore is now working"
 
 ```
 
+### 清除本地过期资源
+
+```
+git fetch --all --prune
+```
+
 ### Git 全局配置
 
 - https
